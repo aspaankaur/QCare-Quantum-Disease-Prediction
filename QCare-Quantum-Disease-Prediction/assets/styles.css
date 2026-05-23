@@ -1,0 +1,107 @@
+/* ============================================================
+   QCare — Quantum Disease Risk Predictor
+   Custom Streamlit Styles
+   ============================================================ */
+
+/* ── App background ─────────────────────────────────────────── */
+.stApp {
+    background-color: #f5f7fa;
+}
+
+/* ── Main content block ─────────────────────────────────────── */
+.block-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    padding: 2rem 2.5rem;
+    max-width: 960px;
+    margin: 2rem auto;
+}
+
+/* ── Page heading (h1) ──────────────────────────────────────── */
+h1 {
+    color: #1a73e8;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* ── Section headings (h2, h3) ──────────────────────────────── */
+h2, h3 {
+    color: #1a73e8;
+    font-weight: 600;
+}
+
+/* ── Risk badge ─────────────────────────────────────────────── */
+.risk-badge {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 1.1rem;
+    padding: 0.45em 1.1em;
+    border-radius: 999px;   /* fully rounded pill */
+    letter-spacing: 0.03em;
+    text-align: center;
+}
+
+/* ── Form container card ────────────────────────────────────── */
+[data-testid="stForm"] {
+    background-color: #ffffff;
+    border: 1px solid #e3e8f0;
+    border-radius: 10px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+    padding: 1.5rem 2rem;
+}
+
+/* ── Submit button ──────────────────────────────────────────── */
+[data-testid="stFormSubmitButton"] > button {
+    background-color: #1a73e8;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    padding: 0.5rem 1.5rem;
+    transition: background-color 0.2s ease;
+}
+
+[data-testid="stFormSubmitButton"] > button:hover {
+    background-color: #1558b0;
+}
+
+/* ── Metric cards ───────────────────────────────────────────── */
+[data-testid="stMetric"] {
+    background-color: #f0f4ff;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    border-left: 4px solid #1a73e8;
+}
+
+/* ── Info / warning / error boxes ──────────────────────────── */
+[data-testid="stAlert"] {
+    border-radius: 8px;
+}
+
+/* ── Sidebar (if used) ──────────────────────────────────────── */
+[data-testid="stSidebar"] {
+    background-color: #eef2fb;
+}
+
+/* ── Spinner text ───────────────────────────────────────────── */
+.stSpinner > div {
+    color: #1a73e8;
+}
+
+/* ── Plotly chart container ─────────────────────────────────── */
+[data-testid="stPlotlyChart"] {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* ── General typography ─────────────────────────────────────── */
+body, .stApp {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    color: #2c3e50;
+}
+
+p, li, label {
+    color: #4a5568;
+    line-height: 1.6;
+}
